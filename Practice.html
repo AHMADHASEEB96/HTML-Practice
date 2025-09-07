@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=3.0">
+    <!-- If not used, problems will happen in smaller sscreens -->
+    <meta name="description" content="this is a file to practive HTML">
+    <base href="https://qabilah.com/discover/content" target="-blank"> <!-- represents the default url and links behaviour if not defined in the links elements,
+         can be used once in a document -->
+    <!-- <meta http-equiv ='refresh' content="2"> -->
+    <title> HTLM Practice</title>
+    <!-- Each page has a title shows on the tap when you change pages, if not used or if empty the ip is displayed -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <style>
+        th,
+        td {
+            /* Add or remove elements, you can indlucde the "table" itself in the styling too  */
+            /* border: 1px solid black; */
+            border-radius: 5px;
+            /* Not working with border-collapse : collapse */
+            /* border-collapse: collapse; Works when applied to the table itself not the cells  */
+            padding: 5px 8px;
+            /* background-color: aquamarine; */
+            /* background-color of the table overrides the bg of td and th */
+        }
+
+        table {
+            /* border-collapse: collapse; */
+        }
+
+        .nd-table td,
+        th {
+            border: 1px solid black;
+        }
+
+        .nd-table {
+            border-spacing: 30px;
+        }
+
+        .rd-table tr:hover {
+            background-color: grey;
+        }
+
+        /* Display the list items horozontly */
+        li {
+            /* float : left; */
+        }
+    </style>
+</head>
+
+<body>
+    <h1> This is a file to practice HTML</h1> <!-- Used once in a page ( HTML document) -->
+    <hr>
+    <div class="table">
+        <h2>Table</h2>
+        <table style="width: 100%;">
+            <caption> Students </caption>
+            <thead>
+                <tr style="background-color : grey">
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th style="width : 40%;">Country</th>
+                    <!-- resizing the width of one of the cells resizes the whole column (40% of the table here )-->
+                    <th>City</th>
+                    <th>Nationaltiy</th>
+                </tr>
+            <tbody>
+                <tr style="height: 100px; background-color: aliceblue;">
+                    <!-- Percentage size unit did not work,dont know why. -->
+                    <td style="background-color: black; color: white;">Ahmad</td>
+                    <td>28</td>
+                    <td>Egypt</td>
+                    <td>Alex</td>
+                    <td>Egyptian</td>
+                </tr>
+
+                <tr>
+                    <td>Ahmad</td>
+                    <td>28</td>
+                    <td>Egypt</td>
+                    <td>Alex</td>
+                    <td>Egyptian</td>
+                </tr>
+
+                <tr>
+                    <td>Ahmad</td>
+                    <td>28</td>
+                    <td>Egypt</td>
+                    <td>Alex</td>
+                    <td>Egyptian</td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+    <hr>
+    <div class="nd-table">
+        <table style="border: 1px solid black;">
+            <thead>
+                <tr>
+                    <th colspan="2">name</th>
+                    <th>mark</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ahmad</td>
+                    <td>Muhammad</td>
+                    <td>98</td>
+                </tr>
+                <tr>
+                    <td>Soha</td>
+                    <td>Samira</td>
+                    <td>99</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <hr>
+    <div class="rd-table">
+        <table>
+            <caption> Use column as a header </caption>
+            <tr>
+                <th> Name </th>
+                <td> Ahmad </td>
+                <td> Ali </td>
+                <td> Saad </td>
+            </tr>
+            <tr>
+                <th rowspan="2">phones</th>
+                <td>01555807058</td> <!-- 1st phone for Ahmad -->
+                <td>01555847585</td> <!-- 1st phone for Ali -->
+                <td>01654895857</td> <!-- 1st phone for Saad -->
+            </tr>
+            <tr> <!-- No th here because the previous th alreay spans over two rows -->
+                <td>01555807058</td> <!-- nd phone for Ahmad -->
+                <td>01555847585</td> <!-- nd phone for Ali -->
+                <td>01654895857</td> <!-- nd phone for Saad -->
+            </tr>
+        </table>
+    </div>
+
+    <hr>
+    <!-- Desctiption list -->
+    <dl>
+        <dt> Ahmad </dt> <!-- Term -->
+        <dd> Is a human </dd> <!-- Details -->
+        <dt> Milk </dt>
+        <dd> Is a white drink s</dd>
+    </dl>
+    <hr>
+    <ul> <!-- Put the list-style-type here to put it on all list items markers -->
+        <li style="list-style-type : disc"> Ahmad</li>
+        <li style="list-style-type : circle"> Ahmad</li>
+        <li style="list-style-type : square"> Ahmad</li>
+        <li style="list-style-type : none"> Ahmad</li>
+        <li style="list-style-type : anyunvalidvalue"> Ahmad</li> <!--  Gives number -->
+        <li><a href="#goto"> Go to </a></li> <!--  A bookmark to jump to a pecific part -->
+    </ul>
+    <hr>
+    <a href="https://www.upwork.com/ab/account-security/login?redir=%2Fnx%2Ffind-work%2Fbest-matches"> Link </a>
+    <hr>
+    <ol> <!-- <ol start="5"></ol> -->
+        <li type="1">Ahmad</li>
+        <li type="a">Ahmad</li>
+        <li type="A">Ahmad</li>
+        <li type="I" id="goto">Ahmad</li> <!-- Uppercase roman number -->
+        <li type="i">Ahmad</li> <!-- lowercase roman number -->
+    </ol>
+    <hr>
+    <iframe src="https://forasna.com/jobseeker/dashboard" name="targeted-iframe" title="This is an iframe element"
+        frameborder="0" style="width: 100%;"></iframe> <!-- Display a page within a page -->
+    <a href="https://www.ilovepdf.com/" target="targeted-iframe"> Display the refrenced link in the targeted IFrame</a>
+    <hr>
+    <details>
+        <summary> Extra info</summary>
+        Extra details will display here incase user wanted to know more.
+    </details>
+    <hr>
+
+    <picture> <!-- Displays different images in deffirent screen sizes -->
+        <source
+            srcset="https://media.istockphoto.com/id/814423752/photo/eye-of-model-with-colorful-art-make-up-close-up.jpg?s=612x612&w=0&k=20&c=l15OdMWjgCKycMMShP8UK94ELVlEGvt7GmB_esHWPYE="
+            media="(max-width: 600px)">
+        <source
+            srcset="https://images.unsplash.com/photo-1575936123452-b67c3203c357?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D"
+            media="(max-width: 1500px)">
+        <source
+            srcset="https://preview.redd.it/why-do-images-look-different-on-macbook-than-on-iphone-v0-l6o08njog0ge1.jpg?width=640&crop=smart&auto=webp&s=9cbb5f7c8c9f12af12155c7cd3d8a6a3b79ab721">
+        <img src="https://images.unsplash.com/photo-1672767126157-0424dcfd2869?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI5fHx8ZW58MHx8fHx8"
+            alt="trees in the foggy forest">
+    </picture>
+    <hr>
+    <p> Next elements display some content in a monospace font </p>
+    <code> <!-- Does not preserve whitespaces (ignore them) -->
+         x=4;
+         y=2;
+    </code>
+    <pre> <!-- For code to preserve whitespaces  -->
+        content in this block-level elements will 
+        preserve the 
+        whitespaces
+        <code>
+            x=4;
+            y=2;
+        </code>
+    </pre>
+    <p> To save press <kbd> ctr + s</kbd> </p> <!-- keyboard output -->
+    <p> Computer says </p>
+    <p> <samp> File not found. <br> press <kbd>ctrl + r </kbd> to reload</samp></p> <!-- Sample output -->
+    <hr>
+    <p>The area of a triangle is: 1/2 x <var>b</var> x <var>h</var>, where <var>b</var> is the base, and <var>h</var> is
+        the
+        vertical height.
+    </p> <!-- Referes to a variable, diplayes the content in italic to make it stand out  -->
+
+    <section class="opnions">
+        <header>
+            <h2> Opnions </h1>
+        </header>
+
+        <article style="background-color: azure;">
+            <article>
+                <header>
+                    <h3>Companies opnions</h3>
+                </header>
+                <div>
+                    <p>Opnions will be displayed here</p>
+                </div>
+            </article>
+            <article>
+                <header>
+                    <h3> Job seekers opnions </h3>
+                </header>
+                <div>
+                    <p>Opnions will be displayed here</p>
+                </div>
+            </article>
+        </article>
+        <footer>
+            <p> Display more information about opnions here, like, hire with us, contact us... </p>
+        </footer>
+    </section>
+    <hr>
+    <p> 10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;km</p>
+    <hr>
+
+
+    <h3> Form </h3>
+    <form action="form-handle-file" id="practice-form" target="_self" methos="post" autocomplete="on"
+        enctype="multipart/form-data" novalidate>
+        <!--self, blank, top, patent, framename-->
+        <!-- completes the inputs based on data entered before -->
+        <!-- Novalidate, dont validate the data when the form is submitted -->
+        <fieldset> <!-- Groups related inputs -->
+            <legend> Names </legend> <!-- Titles the group -->
+            <label for="fname"> First name</label>
+            <input type="text" name="fname" id="fname" autofocus> <!-- Focus on it when the page loads -->
+            <label for="lname"> Last name </label>
+            <input type="text" name="lname" id="lname" autofocus><br>
+            <!-- Focuses only on the first input with the attribute -->
+        </fieldset>
+        <fieldset>
+            <legend>Raters</legend>
+            <label for="skill"> Sills</label>
+            <select name="skill" id="skill" size="0" multiple> <!-- size: number of viszible options --> <!-- inline -->
+                <optgroup label="fronend">
+                    <option value="js"> Javascript</option> <!-- First is elected be default -->
+                    <option value="html" selected>HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="angular">Angular</option>
+                </optgroup>
+                <optgroup label="backend">
+                    <option value="c#">c#</option>
+                </optgroup>
+            </select>
+            <br>
+            <textarea name="mutlibe-lines-description" id="mld" cols="100" rows="20"></textarea> <!-- inline -->
+        </fieldset>
+        <fieldset>
+            <legend> Radio buttons</legend>
+            <input type="radio" id="html" name="fav_language" value="HTML">
+            <label for="html">HTML</label><br>
+            <input type="radio" id="css" name="fav_language" value="CSS">
+            <label for="css">CSS</label><br>
+            <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+            <label for="javascript">JavaScript</label>
+        </fieldset>
+        <br>
+        <label for="finished-projects-input"> Finished projects </label>
+        <input type="text" list="finished-projects" id="finished-projects-input">
+        <datalist id="finished-projects">
+            <option value="my name"></option>
+            <option value="the old school"></option>
+            <option value="agent kit"></option>
+            <option value="web blog"></option>
+        </datalist> <!-- Stores pre-defined options for an input --> <br>
+        <fieldset>
+            <legend> Date range</legend>
+            <label for="startdate"> Start date </label>
+            <input type="date" name="mindate" id="mindate" min="2024-01-01"> <!-- yyyy-mm-dd -->
+            <!-- id nad name can have the same value, it is ok. -->
+            <label for="enddate"> End date </label>
+            <input type="date" name="maxdate" id="maxdate" max="01-01-2026"> <!-- Not valid -->
+            <input type="time">
+            <input type="datetime-local">
+        </fieldset>
+        <br>
+        <input type="text" value="readyonlyValue" readonly>
+        <!-- Value attt, sets an initial value, as readyonly, will be sent to the handler but can not be modified, can be copied though -->
+        <input type="disabled value" disabled> <!-- Can not be sent with the form data -->
+        <input type="text" size="40" value="sized input"> <!-- Defines the width of the field in characters -->
+        <input type="text" value="limited-length field"
+            maxlength="10"><!-- Accepts 10 characters only,  starts with more though if the initial value is more -->
+        <input type="number" min="18" max="50">
+        <!-- min and max values for number, range, dates, validation heppns on submition -->
+        <input type="file" name="files" multiple> <!--choose mulitble, with files and emails -->
+        <input type="tel" id="phone" name="phone" placeholder="123-45-678" pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}"
+            title="Valid numbers only">
+        <input type="number" step="3"> <!-- Example: if step="3", legal numbers could be -3, 0, 3, 6, etc.-->
+
+        <input type="button" onclick="alert('Hello!')" value="Say hello">
+        <fieldset>
+            <legend> Process the form </legend>
+            <button type="submit"> Save </button> <!-- inline --> <br>
+            <button type="submit" formaction="process-as-admin-file-path.php" formmethod="post" formtarget="_blank"
+                formnovalidate> Save as an adminstrator
+            </button>
+            <!-- inline -->
+            <!-- These  attributes override related attributes in the "form" tag when this specific submit or image input is clicked-->
+            <br>
+            <input type="image" alt="submit"
+                src="https://png.pngtree.com/png-clipart/20190920/original/pngtree-cartoon-arrow-pointing-to-the-right-png-image_4657150.jpg"
+                width="50px" height="50px"> <!--generates and image as a submit button-->
+            <input type="submit" formenctype="multipart/form-data" value="Submit as Multipart/form-data">
+            <input type="reset">
+        </fieldset>
+
+    </form>
+    <hr>
+    <input type="text" form="practice-form"> <!-- loated outside of the form but still belonds to it -->
+
+    <div style="height: 200px;"></div>
+
+
+
+
+
+
+    <script></script>
+    <noscript> Scripts are not allowed to be displayed in this browser </noscript>
+</body>
+
+</html>
